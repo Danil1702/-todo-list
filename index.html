@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Мои задачи</title>
+<link rel="stylesheet" href="style.css">
+<main>
+<header>
+<h1>Мои задачи<span>.</span></h1>
+<time></time>
+</header>
+<div class="layout">
+<aside>
+<div class="stats">
+<div><strong>Прогресс</strong><div id="summary" aria-live="polite"></div></div>
+<div class="ring"><b></b></div>
+</div>
+<div class="note">
+<svg aria-hidden="true" viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="3">
+<circle cx="30" cy="30" r="28"/>
+<path d="M21 17v10m18-10v10M14 33a17 17 0 0 0 32 0"/>
+</svg>
+<div id="message"></div>
+</div>
+</aside>
+<section>
+<form>
+<input aria-label="Новая задача" placeholder="Что нужно сделать?" maxlength="300" required pattern=".*\S.*" autocomplete="off">
+<button aria-label="Добавить задачу"><span>＋</span> Добавить</button>
+</form>
+<nav aria-label="Фильтр задач">
+<button>Все</button><button>Активные</button><button>Выполненные</button>
+</nav>
+<ul></ul>
+<p id="empty"></p>
+<p hidden role="alert">Браузер не может сохранить изменения. Проверьте настройки хранилища.</p>
+</section>
+</div>
+</main>
+<template>
+<li><label><input type="checkbox"><span></span></label>
+<button title="Удалить задачу"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M9 6V3h6v3M5 6l1 14q0 1 2 1h8q2 0 2-1l1-14M10 10v7m4-7v7"/></svg></button></li>
+</template>
+<script src="app.js"></script>
+</html>
